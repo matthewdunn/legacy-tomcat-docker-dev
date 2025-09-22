@@ -1,0 +1,11 @@
+# Placeholder file for JDBC drivers
+# 
+# Copy your SQL Server JDBC drivers to this directory before building:
+# 
+# Example:
+#   copy "C:\DevTools\apache-tomcat-9.0.95\lib\mssql-jdbc-*.jar" .
+#   copy "C:\DevTools\apache-tomcat-9.0.95\lib\sqljdbc*.jar" .
+#
+# Common JDBC drivers needed:
+# - mssql-jdbc-XX.X.X.jre8.jar (Microsoft SQL Server JDBC Driver)
+# - sqljdbc4.jar or sqljdbc42.jar (Alternative SQL Server drivers)

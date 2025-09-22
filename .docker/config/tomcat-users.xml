@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tomcat-users xmlns="http://tomcat.apache.org/xml"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://tomcat.apache.org/xml tomcat-users.xsd"
+              version="1.0">
+			  
+  <!-- used for HMCTS application -->
+  <role rolename="webuser"/>
+  <user username="sysadm" password="password" roles="webuser"/>
+
+  <user username="admin" password="admin" roles="admin-gui,manager-gui,manager-script" />
+  <user username="avoka" password="avoka" roles="HMCTS_WS,AVOKA_WS" />
+  <user username="hmcts" password="hmcts" roles="HMCTS_WS,AVOKA_WS" />
+  <user username="HmiApiUser1" roles="HMCTS_WS" />
+</tomcat-users>

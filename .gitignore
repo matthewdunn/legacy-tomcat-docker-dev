@@ -1,0 +1,123 @@
+# ===================================================================
+# Docker Development Environment - .gitignore
+# Excludes application source code and sensitive data
+# ===================================================================
+
+# ===================================================================
+# APPLICATION SOURCE CODE (EXCLUDE FROM DOCKER INFRASTRUCTURE REPO)
+# ===================================================================
+
+# Legacy application source (your actual app goes in separate repo)
+legacy-app/
+!legacy-app/test-db/
+
+# Application configuration with sensitive data
+config/application-config.xml
+
+# ===================================================================
+# ENVIRONMENT & CREDENTIALS
+# ===================================================================
+
+# Environment files with real credentials
+.env
+.env.local
+.env.production
+
+# Keep template for new developers
+!.env.template
+
+# ===================================================================
+# BUILD OUTPUTS & RUNTIME DATA
+# ===================================================================
+
+# Build artifacts
+dist/
+*/dist/
+*/WEB-INF/classes/
+*.war
+*.jar
+target/
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+temp/
+tmp/
+
+# Docker volumes and data
+docker-data/
+docker-volumes/
+
+# ===================================================================
+# DEVELOPMENT TOOLS
+# ===================================================================
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===================================================================
+# DOCKER SPECIFIC
+# ===================================================================
+
+# Docker override files (for local customization)
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Docker build cache
+.docker-cache/
+
+# ===================================================================
+# BACKUP & TEMPORARY FILES
+# ===================================================================
+
+# Backup files
+*.bak
+*.backup
+*.old
+*~
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+# ===================================================================
+# SECURITY & KEYS
+# ===================================================================
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Configuration with secrets
+*-secrets.yml
+*-secrets.yaml
+secrets/
+
+# ===================================================================
+# CUSTOM EXCLUSIONS
+# ===================================================================
+
+# Add your custom exclusions here
+# custom-folder/
+# *.custom
