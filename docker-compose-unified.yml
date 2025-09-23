@@ -12,10 +12,6 @@ services:
     volumes:
       # Direct bind mounts - no permission issues
       - ./legacy-app:/app/legacy-app:ro
-      # Mount Docker templates for setup
-      - ./.docker/templates:/app/templates:ro
-      # Mount configuration
-      - ./config/application-config.xml:/app/config/application-config.xml:ro
       # Mount logs directory
       - ./logs:/app/logs
     environment:
